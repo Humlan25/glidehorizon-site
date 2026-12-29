@@ -17,7 +17,7 @@ Keep shared navigation and footers consistent across all seven HTML pages. App c
 
 GlideHorizon is free to use under the [GlideHorizon Proprietary Public-Use License](LICENSE), not open source. The [Terms page](site/terms.html#license) reproduces the complete approved license; preserve its wording when updating the page. Experimental-use limitations remain in force and Ko-fi contributions are optional. License, support and privacy inquiries go to [ubackudd@gmail.com](mailto:ubackudd@gmail.com); no support or update commitment is made.
 
-The approved-license website update accompanies Android v1.0.5 (version code 1013). Its APK bundles the approved license in `assets/GlideHorizon-LICENSE.txt`. Publish it with a new `v1.0.5` tag; do not relabel or overwrite v1.0.2. For future updates, verify the APK's actual version and bundled license before following the release procedure below. Confirm that the deployed Downloads page links the new version and that the deployed [Terms](https://humlan25.github.io/glidehorizon-site/terms.html) and [Privacy](https://humlan25.github.io/glidehorizon-site/privacy.html) pages contain the approved license and contact updates. Do not claim Google Play availability.
+The checked-in APK is Android v1.0.11 (version code 1040) and bundles the approved license in `assets/GlideHorizon-LICENSE.txt`. Verify the APK's actual version and bundled license for each update before following the release procedure below. The deployed Downloads page shows the latest published release, which may differ from the checked-in APK. Do not claim Google Play availability.
 
 ## Publish with GitHub Pages
 
